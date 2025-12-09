@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyDYwbjvXugPWBnlly4ia8YEEL1LDlcae_U</string>
+	<key>GCM_SENDER_ID</key>
+	<string>367560513488</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.actividadNotificaciones</string>
+	<key>PROJECT_ID</key>
+	<string>noti-push-7a14e</string>
+	<key>STORAGE_BUCKET</key>
+	<string>noti-push-7a14e.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:367560513488:ios:1b60a6f7e0000cdd254bd5</string>
+</dict>
+</plist>
